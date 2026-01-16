@@ -1,7 +1,6 @@
 # My-Portfolio
 
-Link 1:- file:///C:/Users/Harish/OneDrive/Desktop/My%20Portfolio/My-Portfolio/index.html              <br>
-Link 2:- https://harishprofile.w3spaces.com/              <br>
+Link 1:- https://harishprofile.w3spaces.com/              <br>
 
 # Personal Portfolio Website <br>
 
